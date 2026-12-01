@@ -1,4 +1,4 @@
-# 🏪 INVENTARIS TOKO
+# INVENTARIS TOKO
 ### Sistem Informasi Manajemen Inventaris dan Kasir Berbasis Web
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ---
 
-## 📌 1. Tentang Proyek
+## 1. Tentang Proyek
 
 **Inventaris Toko** merupakan aplikasi berbasis web yang dikembangkan untuk membantu proses pengelolaan data barang, pemantauan stok, serta aktivitas transaksi penjualan dalam sebuah toko.
 
@@ -25,7 +25,7 @@ Selain menyediakan fitur manajemen barang, aplikasi ini juga dilengkapi dengan m
 
 Proyek ini dikembangkan menggunakan teknologi web modern dengan pendekatan komponen agar kode program lebih terorganisasi, mudah dipelihara, dan dapat dikembangkan lebih lanjut.
 
-## 🎯 2. Tujuan Pengembangan
+## 2. Tujuan Pengembangan
 
 Tujuan pengembangan aplikasi ini adalah:
 
@@ -36,9 +36,9 @@ Tujuan pengembangan aplikasi ini adalah:
 - Menyediakan sistem pengelolaan inventaris yang terstruktur.
 - Meningkatkan efisiensi operasional toko melalui sistem digital.
 
-## ✨ 3. Fitur Utama
+## 3. Fitur Utama
 
-### 📦 Manajemen Inventaris
+### Manajemen Inventaris
 - Menampilkan daftar barang.
 - Menambahkan data barang baru.
 - Mengubah informasi barang.
@@ -47,13 +47,13 @@ Tujuan pengembangan aplikasi ini adalah:
 - Mengelola kategori barang.
 - Melakukan pencarian dan penyaringan data.
 
-### 📊 Monitoring Stok
+### Monitoring Stok
 - Menampilkan informasi jumlah stok.
 - Menampilkan status ketersediaan barang.
 - Memberikan indikator kondisi stok.
 - Menyediakan ringkasan statistik inventaris.
 
-### 🛒 Sistem Kasir
+### Sistem Kasir
 - Memilih barang untuk transaksi.
 - Menambahkan barang ke keranjang.
 - Mengatur jumlah pembelian.
@@ -71,7 +71,7 @@ Tujuan pengembangan aplikasi ini adalah:
 - Paginasi daftar data.
 - Pengujian fungsi dan komponen.
 
-## 🧰 4. Teknologi yang Digunakan
+## 4. Teknologi yang Digunakan
 
 | Teknologi | Kegunaan |
 |---|---|
@@ -85,7 +85,7 @@ Tujuan pengembangan aplikasi ini adalah:
 | Git | Version control |
 | GitHub | Penyimpanan dan kolaborasi kode sumber |
 
-## 📁 5. Struktur Direktori
+## 5. Struktur Direktori
 
 # Struktur Folder Proyek Inventaris Toko
 
@@ -215,7 +215,7 @@ Aturan pemakaian yang disarankan:
 - Pengujian untuk fungsi pada `lib/` berada di `__tests__/`.
 
 
-## 🚀 6. Instalasi dan Menjalankan Aplikasi
+## 6. Instalasi dan Menjalankan Aplikasi
 
 Ikuti langkah berikut untuk menjalankan proyek di komputer lokal.
 
@@ -262,7 +262,7 @@ http://localhost:3000
 
 Aplikasi akan berjalan pada lingkungan pengembangan lokal.
 
-## 🧪 7. Pengujian Aplikasi
+## 7. Pengujian Aplikasi
 
 Proyek ini menggunakan Vitest sebagai alat pengujian untuk memeriksa fungsi, logika aplikasi, dan komponen.
 
@@ -287,7 +287,7 @@ Pengujian mencakup beberapa bagian, antara lain:
 - Pengujian validasi.
 - Pengujian komponen antarmuka.
 
-## 🔄 8. Pengembangan Selanjutnya
+## 8. Pengembangan Selanjutnya
 
 Beberapa pengembangan yang dapat dipertimbangkan untuk meningkatkan kemampuan aplikasi:
 
@@ -301,7 +301,7 @@ Beberapa pengembangan yang dapat dipertimbangkan untuk meningkatkan kemampuan ap
 - Dashboard analitik penjualan.
 - Fitur pencadangan dan pemulihan data.
 
-## 👨‍💻 9. Kontribusi
+## 9. Kontribusi
 
 Kontribusi terhadap pengembangan proyek ini sangat terbuka.
 
@@ -330,7 +330,7 @@ git push origin fitur-baru
 
 6. Buat Pull Request untuk mengajukan perubahan.
 
-## ⚖️ 10. Lisensi dan Hak Cipta
+## 10. Lisensi dan Hak Cipta
 
 **Inventaris Toko** merupakan perangkat lunak yang dikembangkan sebagai bagian dari proyek pengembangan sistem informasi berbasis web.
 
@@ -366,7 +366,7 @@ Teks lengkap lisensi dapat ditemukan pada file `LICENSE` di direktori utama repo
   Developed by NexChannel · 2026
 </p>
 
-## 📬 11. Informasi Repository
+## 11. Informasi Repository
 
 | Keterangan | Informasi |
 |---|---|
