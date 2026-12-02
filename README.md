@@ -1,10 +1,6 @@
 # INVENTARIS TOKO
 ### Sistem Informasi Manajemen Inventaris dan Kasir Berbasis Web
 
-<p align="center">
-  **Aplikasi Pengelolaan Inventaris Toko yang Modern, Efisien, dan Terintegrasi**
-</p>
-
 **Aplikasi Pengelolaan Inventaris Toko yang Modern, Efisien, dan Terintegrasi**
 
 \<p align="center">   \<img src="[https://img.shields.io/badge/Next.js-Framework-black?logo=next.js](https://img.shields.io/badge/Next.js-Framework-black?logo=next.js)" alt="Next.js" />   \<img src="[https://img.shields.io/badge/React-Library-61DAFB?logo=react](https://img.shields.io/badge/React-Library-61DAFB?logo=react)" alt="React" />   \<img src="[https://img.shields.io/badge/JavaScript-ES6+-yellow?logo=javascript](https://img.shields.io/badge/JavaScript-ES6+-yellow?logo=javascript)" alt="JavaScript" />   \<img src="[https://img.shields.io/badge/Testing-Vitest-6E9F18?logo=vitest](https://img.shields.io/badge/Testing-Vitest-6E9F18?logo=vitest)" alt="Testing" />   \<img src="[https://img.shields.io/badge/License-MIT-blue.svg](https://img.shields.io/badge/License-MIT-blue.svg)" alt="MIT License" /> \</p>
