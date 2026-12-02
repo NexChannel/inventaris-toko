@@ -8,6 +8,10 @@ import os from "node:os";
 // revalidateTag hanya berjalan di dalam Next.js; di test diganti fungsi palsu
 vi.mock("next/cache", () => ({ revalidateTag: vi.fn(), cacheTag: vi.fn(), cacheLife: vi.fn() }));
 
+// Sesi admin diganti nilai yang bisa diatur per test (bawaan: sudah masuk)
+const sesi = vi.hoisted(() => ({ isi: { nama: "admin" } }));
+vi.mock("@/lib/sesi", () => ({ ambilSesi: async () => sesi.isi }));
+
 import { revalidateTag } from "next/cache";
 import { GET as daftarGET, POST } from "@/app/api/barang/route";
 import { GET, PUT, DELETE } from "@/app/api/barang/[id]/route";
@@ -22,6 +26,7 @@ beforeEach(async () => {
   await mkdir(path.join(folderUji, "data"));
   await copyFile(path.join(AKAR_PROYEK, "data/barang-awal.json"), path.join(folderUji, "data/barang-awal.json"));
   vi.spyOn(process, "cwd").mockReturnValue(folderUji);
+  sesi.isi = { nama: "admin" };
 });
 
 afterEach(async () => {
@@ -36,7 +41,6 @@ const minta = (url, method = "GET", body) =>
     body: body === undefined ? undefined : typeof body === "string" ? body : JSON.stringify(body),
   });
 const konteks = (id) => ({ params: Promise.resolve({ id: String(id) }) });
-
 const BARU = {
   kode: "ATK-004",
   nama: "Penggaris 30 cm",
@@ -157,5 +161,17 @@ describe("POST /api/transaksi", () => {
   it("400 untuk keranjang kosong, 404 untuk barang yang tidak ada", async () => {
     expect((await bayar({ item: [] })).status).toBe(400);
     expect((await bayar({ item: [{ id: 99, jumlah: 1 }], metode: "qris", pelanggan: "", bayar: "" })).status).toBe(404);
+  });
+});
+
+describe("perlindungan API: wajib admin untuk mengubah data", () => {
+  it("POST, PUT, DELETE tanpa sesi → 401; GET tetap boleh", async () => {
+    sesi.isi = null;
+    expect((await POST(minta("/api/barang", "POST", BARU))).status).toBe(401);
+    expect((await PUT(minta("/api/barang/12", "PUT", BARU), konteks(12))).status).toBe(401);
+    const hapus = await DELETE(minta("/api/barang/12", "DELETE"), konteks(12));
+    expect(hapus.status).toBe(401);
+    expect(await hapus.json()).toEqual({ pesan: "Harus masuk sebagai admin." });
+    expect((await GET(minta("/api/barang/12"), konteks(12))).status).toBe(200);
   });
 });

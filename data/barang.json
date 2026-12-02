@@ -5,7 +5,7 @@
     "nama": "Buku Tulis 58 Lembar",
     "kategori": "Alat Tulis",
     "harga": 5000,
-    "stok": 118,
+    "stok": 120,
     "satuan": "pcs"
   },
   {
@@ -106,14 +106,5 @@
     "harga": 15000,
     "stok": 22,
     "satuan": "botol"
-  },
-  {
-    "id": 13,
-    "kode": "KBR-004",
-    "nama": "Sapu",
-    "kategori": "Kebersihan",
-    "harga": 25000,
-    "stok": 9,
-    "satuan": "batang"
   }
 ]
